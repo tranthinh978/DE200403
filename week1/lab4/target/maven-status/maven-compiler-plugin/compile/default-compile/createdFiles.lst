@@ -1,0 +1,4 @@
+com\mycompany\lab4\Main.class
+model\EquationSolver.class
+view\EquationView.class
+controller\EquationController.class

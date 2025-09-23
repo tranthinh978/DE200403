@@ -1,0 +1,4 @@
+controller\ConverterController.class
+com\mycompany\lab3\Main.class
+model\BaseConverter.class
+view\ConverterView.class

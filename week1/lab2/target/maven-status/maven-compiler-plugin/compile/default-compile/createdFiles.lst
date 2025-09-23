@@ -1,0 +1,4 @@
+controller\LinearSearchController.class
+view\LinearSearchView.class
+com\mycompany\lab2\Main\Main.class
+model\LinearSearch.class
